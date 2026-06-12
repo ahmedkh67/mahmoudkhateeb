@@ -1,12 +1,12 @@
 "use client";
 
-import React, { useRef, ReactNode } from "react";
+import{ useRef, ReactNode } from "react";
 import {
   motion,
   useTransform,
   useScroll,
   MotionValue,
-} from "motion/react";
+} from "framer-motion";
 
 import { MiddleText } from "@/Constants/base";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import React, { useState } from "react";
+import{ useState } from "react";
 
 const Menubar = () => {
   const [isOpen, setIsOpen] = useState(false);

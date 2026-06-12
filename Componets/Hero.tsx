@@ -1,7 +1,5 @@
 "use client"
 
-import React from 'react'
-import Navsm from './Navsm'
 import { motion } from 'framer-motion';
 
 type Props = {

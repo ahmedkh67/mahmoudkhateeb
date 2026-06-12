@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState } from 'react'
+
 // Import Swiper React components
 import { Swiper, SwiperSlide } from 'swiper/react';
 // Import Swiper styles
@@ -11,12 +11,12 @@ import 'swiper/css/navigation';
 
 
 // import required modules
-import { Pagination, Navigation, Autoplay,FreeMode } from 'swiper/modules';
+import { Autoplay,FreeMode } from 'swiper/modules';
 
 
 const Slider = () => {
 
-const [swiperRef, setSwiperRef] = useState(null);
+
   return (
     <>
     <div className='w-full h-140 bg-[#fffcf7] flex justify-center items-center md:pl-80 hh z-40 pb-20 md:mt-[-10]'>

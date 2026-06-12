@@ -1,13 +1,13 @@
 "use client"
 
 import React, { useState } from "react";
-import { motion, translateAxis } from "motion/react";
-import { easeOut } from "motion";
+import { motion} from "framer-motion";
+import { easeOut } from "framer-motion";
 
-import { animate, useMotionValue, useTransform } from "motion/react"
+import { animate, useMotionValue, useTransform } from "framer-motion"
 import { useEffect } from "react"
 import { Projects } from "@/Constants/base";
-import { delay } from "framer-motion/dom";
+
 
 const allImages = Projects.flatMap((project) => [
   project.Photo,

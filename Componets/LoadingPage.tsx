@@ -85,13 +85,13 @@ useEffect(() => {
                         >
  
             <motion.div initial={{translateX: 0, scaleX: 1}}
-            animate={enterSite ?  {translateX: -2600 , scaleX: 2} : {translateX: -500, scaleX: 1} } 
+            animate={enterSite ?  {translateX: -2900 , scaleX: 2} : {translateX: -500, scaleX: 1} } 
 
             transition={enterSite ?{
     duration: 2,
     times: [0, 0.7, 1],
     ease: [0.42, 0, 0.58, 1],
-  }: {duration: 1 , ease: easeOut, delay: 5} } 
+  }: {duration: 1 , ease: easeOut, delay: 2} } 
             
             className="flex w-full h-screen bg-black 
             fixed top-0 left-0 z-99 justify-center items-center ease-out animateupp overflow-x-visible">
@@ -129,11 +129,11 @@ useEffect(() => {
                 
 
             </motion.div>
-            <motion.div initial={{translateX: 500 , scaleX: 1}} animate={enterSite ? {translateX: -2600, scaleX: 1.5} : {translateX: 0}} 
+            <motion.div initial={{translateX: 500 , scaleX: 1}} animate={enterSite ? {translateX: -2900, scaleX: 1.5} : {translateX: 0}} 
             transition={enterSite ?{
     duration: 2,
     times: [0, 0.7, 1],
-    ease: [0.42, 0, 0.58, 1]} : {duration: 1 , ease: easeOut, delay: 5}} className="flex flex-col w-[501] h-screen bg-black 
+    ease: [0.42, 0, 0.58, 1]} : {duration: 1 , ease: easeOut, delay: 2}} className="flex flex-col w-[501] h-screen bg-black 
             fixed top-0 right-0 z-99 justify-evenly items-center ease-out animateupp overflow-x-visible px-20 pt-30">
 
                     <div className="flex bg-amber-800 w-full h-90 bg-cover bg-center  duration-100 "

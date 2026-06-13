@@ -23,8 +23,8 @@ const words = text.split(" ") ;
   return (
     <>
     <motion.div 
-   initial={{ scaleX: 1.5 , translateX: 1200}}
-    animate={enterSite ? { scaleX: [1.5, 1] , translateX: 0 } : {scaleX: 1.5 , translateX: 1200}}
+   initial={{ scaleX: 1.5 , translateX: 1500}}
+    animate={enterSite ? { scaleX: [1.5, 1] , translateX: 0 } : {scaleX: 1.5 , translateX: 1500}}
     transition={{
     duration: 2.3,
     times: [0, 0.7, 1],

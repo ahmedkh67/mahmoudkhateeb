@@ -8,10 +8,29 @@ import Loadingpage from '@/Componets/LoadingPage';
 import { useState } from 'react';
 import SmoothScrollProvider from '@/Componets/SmoothScrollProvider';
 import Paragraph from '@/Componets/MiddleParagraph';
+import Image from 'next/image';
+import { useEffect } from 'react';
 
 
 export default function Page(){
   const [enterSite, setEnterSite] = useState(false);
+
+  const [showImage, setShowImage] = useState(false);
+
+useEffect(() => {
+  const handleScroll = () => {
+    const reachedBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 450;
+
+    setShowImage(reachedBottom);
+  };
+
+  window.addEventListener("scroll", handleScroll);
+  handleScroll();
+
+  return () => window.removeEventListener("scroll", handleScroll);
+}, []);
 
   
   return (
@@ -66,14 +85,14 @@ export default function Page(){
             
           </div>
         <div className="flex flex-col w-full h-full border-r-1 border-mist-500 pl-10 justify-start items-start">
-            <h1 className="text-4xl text-white flex" >
+            <a className="text-4xl text-white flex" href="/cv-Eng-Mahmoud-Khateeb.pdf" download>
                 Doscover CV
                 <svg width="64px" height="45px" viewBox="0 0 24.00 24.00" fill="none" xmlns="http://www.w3.org/2000/svg" transform="rotate(0)">
                 <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" 
                 stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.048"></g><g id="SVGRepo_iconCarrier"> 
                 <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#ffffff" stroke-width="0.45600000000000007"
                  stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
-            </h1>
+            </a>
         </div>
         <div className="flex flex-col w-full h-full border-r-1 border-mist-500 pl-10 justify-start items-start">
             <h1 className="text-2xl text-mist-300 flex" >MAHMOUD ALKHATEEB</h1>
@@ -82,7 +101,9 @@ export default function Page(){
         </div>
 
       </div>
+      
     <div className="w-full h-100 bg-black flex justify-center items-center pb-20">
+      
 
       <video 
         autoPlay
@@ -96,6 +117,7 @@ export default function Page(){
     </div>
   <Loadingpage enterSite={enterSite} setEnterSite={setEnterSite} />
    </SmoothScrollProvider>
+   <Image src={"/Logoo2.png"} width={350} height={350} alt="wdwmkd" className={`fixed left-0 bottom-0 ${showImage ? "opacity-100" : "opacity-0"}`} />
     </>
   )
 }

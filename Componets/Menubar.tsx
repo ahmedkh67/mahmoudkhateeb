@@ -31,13 +31,16 @@ const Menubar = () => {
           viewBox="0 0 28 28"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
+       
         >
           <path
             d="M4 12H20M4 8H20M4 16H12"
-            stroke="#000000"
+          
             strokeWidth="0.912"
             strokeLinecap="round"
             strokeLinejoin="round"
+            className=" stroke-black"
+
           />
         </svg>
       </div>
@@ -91,14 +94,14 @@ const Menubar = () => {
             
           </div>
           <div className="flex w-full h-1/2 border-t-1 border-mist-500 pt-5 justify-start items-start">
-            <h1 className="text-4xl text-black flex" >
+            <a className="text-4xl text-black flex" href="/cv-Eng-Mahmoud-Khateeb.pdf" download >
                 Discover CV 
                 <svg width="64px" height="45px" viewBox="0 0 24.00 24.00" fill="none" xmlns="http://www.w3.org/2000/svg" transform="rotate(0)">
                 <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" 
                 stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.048"></g><g id="SVGRepo_iconCarrier"> 
                 <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#000000" stroke-width="0.45600000000000007"
                  stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
-            </h1> 
+            </a> 
            
           </div>
           <div className="flex flex-col w-full h-1/2 border-t-1 border-mist-500 pt-5 justify-start items-start">

@@ -145,7 +145,7 @@ useEffect(() => {
 
                     <div className="flex bg-amber-950r w-full h-60 justify-start items-start">
                         <h1 className="text-2xl text-start text-mist-300">
-                            wjhihqikejwqiejq ewqjkkniksa dnakndas edwjadiwq wqkljd klqwjdklqwd
+                            ARCHITECTURE IS A TOOL TO FILL THE GAP BETWEEN IMAGINATION AND REALITY
                         </h1>
                     </div>
 

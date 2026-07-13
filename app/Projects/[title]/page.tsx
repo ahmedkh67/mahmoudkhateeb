@@ -5,6 +5,8 @@ import { useRef, useEffect, useState } from "react";
 import { Projects } from "@/Constants/base";
 import { AnimatePresence, motion, useInView } from "framer-motion";
 import TextReveal from "@/Componets/TextReveal";
+import Image from "next/image";
+
 
 
 
@@ -24,10 +26,13 @@ function ZoomBackground({
   });
 
   return (
+    <>
     <div
       ref={ref}
-      className={`relative overflow-hidden ${className}`}
+       className={`relative overflow-hidden shrink-0 ${className}`}
     >
+            <Image src={"/Logoo2.png"} width={100} height={100} alt='wmdlw' className={`absolute top-0 left-4 z-99`} />
+
       {/* THIS LAYER MUST CONTROL SIZE */}
       <motion.div
         className="w-full h-full"
@@ -45,10 +50,13 @@ function ZoomBackground({
         }}
       />
     </div>
+        
+    </>
   );
 }
 
 export default function ProjectDetails() {
+
 
   const [leaving, setLeaving] = useState(false);
   const [Hovering, setHovering] = useState(false);
@@ -194,42 +202,47 @@ export default function ProjectDetails() {
         </div>
 
         {/* EXTRA PICS */}
-        {project.extraPics?.map((img, index) => {
-          const isOdd = index % 2 === 0;
+{project.extraPics?.map((img, index) => {
+  const isOdd = index % 2 === 0;
 
-          return (
-            <div key={index} className="flex">
-              <ZoomBackground
-                src={img.pic}
-                className="w-300 h-full mx-10"
+  return (
+    <div
+      key={index}
+      className="flex flex-shrink-0"
+    >
+
+      {/* IMAGE */}
+      <ZoomBackground
+        src={img.pic}
+        className="w-[75vw] h-full mx-10 flex-shrink-0"
+        
+      />
+
+      {/* DESCRIPTION */}
+      {img.dis && (
+        <div
+          className={`w-[40vw] h-full flex-shrink-0 flex flex-col ${
+            isOdd ? "justify-start" : "justify-end"
+          }`}
+        >
+          <div
+            className={`h-1/2 flex ${
+              isOdd ? "items-start" : "items-center"
+            }`}
+          >
+            <div className="max-w-[95%]">
+              <TextReveal
+                text={img.dis}
+                className="text-black text-2xl"
+                delay={0.2}
               />
-
-              {img.dis && (
-                <div
-                  className={`flex max-h-screen min-w-1/4 flex-col ${
-                    isOdd
-                      ? "justify-start"
-                      : "justify-end"
-                  } items-start text-black text-2xl`}
-                >
-                  <div
-                    className={`min-w-full h-1/2 flex ${
-                      isOdd
-                        ? "items-start"
-                        : "items-center"
-                    }`}
-                  >
-                    <TextReveal
-                      text={img.dis}
-                      className="text-black text-2xl"
-                      delay={0.2}
-                    />
-                  </div>
-                </div>
-              )}
             </div>
-          );
-        })}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+})}
 
         {/* NEXT PROJECT */}
         <motion.div initial={{translateX: 0}} animate={{
@@ -248,7 +261,7 @@ export default function ProjectDetails() {
       ease: "easeOut",
     },
   }}
-          className={`flex-shrink-0 w-1/2 h-screen flex bg-black -mx-10 -mt-10 ml-10 `}
+          className={`flex-shrink-0 w-1/2 h-screen flex bg-black -mx-20 -mt-10 ml-10 `}
           onHoverStart={() => {setHovering(true)}}
           onHoverEnd={() => {setHovering(false)}}
           onClick={() => {
@@ -274,7 +287,7 @@ export default function ProjectDetails() {
               muted
               loop
               playsInline
-              className="w-full h-1/4 object-cover"
+              className="w-full h-1/3 object-cover"
             >
               <source src="/gh.mp4" type="video/mp4" />
             </video>
@@ -290,6 +303,7 @@ export default function ProjectDetails() {
         
 <AnimatePresence>
   {leaving && ( 
+    <>
      <motion.div
       initial={{ x: "100%" }}
       animate={{ x: 0 }}
@@ -327,6 +341,9 @@ export default function ProjectDetails() {
         {nextProject.title}
       </motion.h1>
     </motion.div>
+      
+    
+    </>
    )}
        
 </AnimatePresence>

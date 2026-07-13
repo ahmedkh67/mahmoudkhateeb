@@ -2,6 +2,7 @@
 
 
 import { motion } from 'framer-motion'
+import Image from 'next/image';
 
 export default function Navbar({
   enterSite,
@@ -17,6 +18,7 @@ export default function Navbar({
       }}
       
       className='w-full h-20 flex justify-center items-center '>
+         
       <h1 style={{
         fontFamily: '"Trebuchet MS", sans-serif',}} className='w-full bg-amber-4 text-center md:text-base text-base text-mist-500 z-99 border-x-1 font-bold'>
             +966 55 309 3421 
@@ -28,11 +30,12 @@ export default function Navbar({
         </h1>
       <a style={{
         fontFamily: '"Trebuchet MS", sans-serif',}} className='w-full bg-amber-4 text-center md:text-base
-         text-base text-mist-500 z-99 border-x-1 font-bold' href="/GF2.pdf" download>
+         text-base text-mist-500 z-99 border-x-1 font-bold' href="/cv-Eng-Mahmoud-Khateeb.pdf" download>
       
             DISCOVER CV 
       </a>
     </motion.div>
+    <Image src={"/Logoo.png"} width={100} height={100} alt='wmdlw' className=' absolute -top-5 left-7 '  />
   
     </>
   )

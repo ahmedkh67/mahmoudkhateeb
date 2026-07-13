@@ -39,12 +39,14 @@ export default function TextReveal({ text, className = "", delay = 0 }: TextReve
       whileInView="show"
       viewport={{ once: true, amount: 0.7 }}
       className={`inline-block ${className}`}
+      
     >
       {words.map((word, i) => (
         <motion.span
           key={i}
           variants={wordVariant}
           className="inline-block"
+          
         >
           {word}
           {i < words.length - 1 ? "\u00A0" : ""} {/* preserve spaces */}

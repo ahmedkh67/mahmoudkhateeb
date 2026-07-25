@@ -25,7 +25,8 @@ export default function Paragraph() {
       ref={element}
       className="flex w-full h-120 mb-20 justify-start items-center z-50 px-40 pr-100 before:content-[''] before:w-200 before:h-100 before:bg-black before:mr-10"
     >
-      <h1 className="text-5xl text-mist-800 text-start flex flex-wrap">
+      <h1 style={{
+        fontFamily: '"Trebuchet MS", sans-serif',}} className="text-5xl text-mist-800 text-start flex flex-wrap">
         {words.map((word, i) => {
           const start = i / words.length;
           const end = start + 1 / words.length;

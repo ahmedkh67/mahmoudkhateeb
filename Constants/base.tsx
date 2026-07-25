@@ -14,7 +14,7 @@ export interface Project {
     }[] ; 
 }
 
-export const MiddleText = "I am a passionate Architect dedicated to designing a diverse range of architectural projects. My focus lies in transforming ideas into visually stunning and functional realities. By creating compelling architectural concepts, I ensure that every space not only meets the client’s goals but also delivers an unforgettable experience for visitors."
+export const MiddleText = "I'M AN ARCHITECTURAL ENGINEER WITH EXPERIENCE WITHIN SEVERAL INDUSTRIES. I HAVE EXPERIENCE DEVELOPING ORIGINATIVE PROPOSALS THAT UTILIZE VARIOUS DESIGN METHODS, SUCH AS ( TOURIST HOTELS, COMMERCIAL AND RESIDENTIAL PROJECTS, ETC.. )."
 
 export const Projects: Project[] = [
     {

@@ -35,7 +35,7 @@ export default function Navbar({
             DISCOVER CV 
       </a>
     </motion.div>
-    <Image src={"/Logoo.png"} width={100} height={100} alt='wmdlw' className=' absolute -top-5 left-7 '  />
+    
   
     </>
   )

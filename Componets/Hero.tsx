@@ -1,6 +1,7 @@
 "use client"
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 type Props = {
   enterSite: boolean;
@@ -22,7 +23,7 @@ const words = text.split(" ") ;
 
   return (
     <>
-    <motion.div 
+    <motion.div
    initial={{ scaleX: 1.5 , translateX: 1500}}
     animate={enterSite ? { scaleX: [1.5, 1] , translateX: 0 } : {scaleX: 1.5 , translateX: 1500}}
     transition={{
@@ -33,11 +34,16 @@ const words = text.split(" ") ;
   }}
     
     
-    className="Herobg absolute top-[-50] w-full md:h-[130vh] h-screen pt-20 "/>
+    className="Herobg absolute top-[-50] w-full md:h-[130vh] h-screen pt-20  "/>
 
 
+   
 
-    <motion.div className=' md:w-4/5 w-full h-[80vh] md:h-screen flex flex-col justify-center items-start md:pl-50 '>
+ =
+
+    <motion.div className=' md:w-4/5 w-full h-[80vh] md:h-screen flex flex-col justify-center items-start md:pl-50 bg-amber-4000'>
+      <Image className="bg-amber-3000 flex absolute right-78 mb-30 " src={'/Logoo.png'} width={275} height={275} alt='logo' />
+
     
       <div className='bg-red-3  md:text-7xl text-5xl text-black z-99 md:h-1/2 h-1/3 w-4/5 flex justify-start md:items-start md:justify-end items-center md:flex-col px-10'>
         
@@ -128,7 +134,7 @@ const words = text.split(" ") ;
         </h1> */}
         <motion.div
         initial={{ scaleX: 0 }}
-        animate={{ scaleX: enterSite ? 1 : 0 }}
+        animate={{ scaleX: enterSite ? 1.4 : 0 }}
         transition={{
         duration: 2,
         ease: [0, 0, 0.1, 1],

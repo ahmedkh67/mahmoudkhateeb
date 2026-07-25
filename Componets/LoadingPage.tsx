@@ -7,6 +7,7 @@ import { easeOut } from "framer-motion";
 import { animate, useMotionValue, useTransform } from "framer-motion"
 import { useEffect } from "react"
 import { Projects } from "@/Constants/base";
+import Image from "next/image";
 
 
 const allImages = Projects.flatMap((project) => [
@@ -93,7 +94,7 @@ useEffect(() => {
     ease: [0.42, 0, 0.58, 1],
   }: {duration: 1 , ease: easeOut, delay: 2} } 
             
-            className="flex w-full h-screen bg-black 
+            className="flex md:w-full h-screen bg-black 
             fixed top-0 left-0 z-99 justify-center items-center ease-out animateupp overflow-x-visible">
                 <div className="flex overflow-hidden ">
                     <motion.div initial={{translateY: 0}} animate={{translateY: 0}} 
@@ -120,7 +121,7 @@ useEffect(() => {
                                 autoPlay
                                 muted
                                 loop
-                                playsInline className='w-200 bg-black object-cover  absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2'>
+                                playsInline className='md:w-200 bg-black object-cover  absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2'>
                             <source src='gh.mp4' type="video/mp4" />
 
                             </video>
@@ -142,6 +143,14 @@ useEffect(() => {
                         }}>
 
                     </div>
+                    <div className="flex w-full justify-start items-center">
+                         <div className="flex bg-gray-50 w-2 h-2/3 mr-4 " />
+                        <Image src={'/Logoo2.png'} width={80} height={70} alt="Logo2" />
+                       
+
+                       
+                    </div>
+                    
 
                     <div className="flex bg-amber-950r w-full h-60 justify-start items-start">
                         <h1 className="text-2xl text-start text-mist-300">

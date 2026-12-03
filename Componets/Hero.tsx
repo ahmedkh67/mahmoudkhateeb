@@ -17,7 +17,7 @@ export default function Hero({
 }) {
 
 const name = "MAHMOUD ALKHATEEB" ;
-const text = "ARCHITECTURE IS A TOOL TO FILL THE GAP BETWEEN IMAGINATION AND REALITY" ;
+const text = "ARCHITECTURE IS A TOOL TO FILL THE GAP BETWEEN IMAGINATION & REALITY" ;
 const words = text.split(" ") ;
 
 
@@ -34,15 +34,18 @@ const words = text.split(" ") ;
   }}
     
     
-    className="Herobg absolute top-[-50] w-full md:h-[130vh] h-screen pt-20  "/>
+    className="Herobg absolute top-[-50] w-full md:h-[130vh] h-screen pt-20 "/>
 
 
    
 
  =
 
-    <motion.div className=' md:w-4/5 w-full h-[80vh] md:h-screen flex flex-col justify-center items-start md:pl-50 bg-amber-4000'>
-      <Image className="bg-amber-3000 flex absolute right-78 mb-30 " src={'/Logoo.png'} width={275} height={275} alt='logo' />
+    <motion.div className=' md:w-full w-full h-[80vh] md:h-screen flex flex-col justify-center items-start md:px-40 0bg-amber-400'>
+      <div className="flex w-full ">
+
+      </div>
+      <Image className="bg-amber-3000 flex absolute right-78 mb-30 hidden " src={'/Logoo.png'} width={275} height={275} alt='logo' />
 
     
       <div className='bg-red-3  md:text-7xl text-5xl text-black z-99 md:h-1/2 h-1/3 w-4/5 flex justify-start md:items-start md:justify-end items-center md:flex-col px-10'>
@@ -80,7 +83,7 @@ const words = text.split(" ") ;
           </div>
         
       </div>
-      <div className='bg-blue-4 text-2xl text-mist-800 z-99 h-1/2 md:w-3/4 w-4/5 flex flex-col justify-start px-10 md:mt-10'>
+      <div className='g-blue-400 text-2xl text-mist-800 z-99 h-1/2 md:w-3/4 w-4/5 flex flex-col justify-start px-10 md:mt-10 overflow-hidden'>
 
         <div className="overflow-hidden">
           <motion.h1

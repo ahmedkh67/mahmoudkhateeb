@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"workbench.preferredDarkColorTheme": "Visual Studio Dark",
+		"workbench.iconTheme": "helium-icon-theme",
+		"workbench.colorTheme": "One Dark Pro Night Flat",
+		"workbench.preferredHighContrastColorTheme": "Visual Studio Dark",
+		"workbench.statusBar.visible": true,
+		"workbench.tips.enabled": true,
+		"workbench.tree.enableStickyScroll": true
+	}
+}

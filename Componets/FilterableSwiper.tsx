@@ -91,6 +91,7 @@ export default function PropertySwiper() {
             slidesPerView={3}
             spaceBetween={270}
             speed={900}
+            loop={true}
             freeMode={{
               enabled: true,
               momentum: true,

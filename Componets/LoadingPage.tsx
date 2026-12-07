@@ -59,7 +59,7 @@ useEffect(() => {
         setCurrentImage(
          (prev) => (prev + 1) % allImages.length
      );
-    }, 400);
+    }, 800);
 
     
 
@@ -124,7 +124,7 @@ useEffect(() => {
                                 playsInline className='md:w-200 bg-black object-cover  absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2'>
                             <source src='gh.mp4' type="video/mp4" />
 
-                            </video>
+                            </video> 
                     </motion.div>
                 </div>
                 
@@ -137,7 +137,7 @@ useEffect(() => {
     ease: [0.42, 0, 0.58, 1]} : {duration: 1 , ease: easeOut, delay: 2}} className="flex flex-col w-[501] h-screen bg-black 
             fixed top-0 right-0 z-99 justify-evenly items-center ease-out animateupp overflow-x-visible px-20 pt-30">
 
-                    <div className="flex bg-amber-800 w-full h-90 bg-cover bg-center  duration-100 "
+                    <div className="flex bg-black w-full h-90 bg-cover bg-center  duration-400 "
                     style={{
                         backgroundImage: `url(${allImages[currentImage]})`,
                         }}>

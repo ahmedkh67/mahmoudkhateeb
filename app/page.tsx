@@ -118,7 +118,7 @@ useEffect(() => {
         </video>
 
     </div>
-  <Loadingpage enterSite={enterSite} setEnterSite={setEnterSite} />
+   <Loadingpage enterSite={enterSite} setEnterSite={setEnterSite} />  
    </SmoothScrollProvider>
    <Image src={"/Logoo2.png"} width={350} height={350} alt="wdwmkd" className={`fixed left-0 bottom-0 ${showImage ? "opacity-100" : "opacity-0"}`} />
     </>

@@ -45,7 +45,7 @@ const words = text.split(" ") ;
       <div className="flex w-full ">
 
       </div>
-      <Image className="bg-amber-3000 flex absolute right-78 mb-30 hidden " src={'/Logoo.png'} width={275} height={275} alt='logo' />
+      <Image className="bg-amber-3000 flex absolute left-12 -top-3 " src={'/Logoo.png'} width={75} height={75} alt='logo' />
 
     
       <div className='bg-red-3  md:text-7xl text-5xl text-black z-99 md:h-1/2 h-1/3 w-4/5 flex justify-start md:items-start md:justify-end items-center md:flex-col px-10'>
